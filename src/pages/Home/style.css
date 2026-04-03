@@ -1,0 +1,57 @@
+.homePage {
+  min-height: 100vh;
+  background: #050816;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  color: white;
+  text-align: center;
+}
+
+.title {
+  font-size: 56px;
+  font-weight: 300;
+  margin: 0;
+}
+
+.subTitle {
+  font-size: 20px;
+  color: #b3b3b3;
+  margin: 0;
+}
+
+.globe {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+  margin: 20px 0;
+}
+
+.citiesContainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.cityButton {
+  padding: 14px 24px;
+  border-radius: 8px;
+  border: none;
+  background: #1c2230;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  min-width: 140px;
+  transition: all 0.2s ease;
+}
+
+.cityButton:hover {
+  background: #2a3245;
+  transform: scale(1.05);
+}
+
+.citiesContainer {
+  max-width: 500px;
+}

@@ -1,6 +1,5 @@
 import "./style.css";
 import moment from "moment";
-import app from "../../services/api.js";
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 
@@ -18,6 +17,7 @@ import {
 } from "react-icons/bs";
 
 import { FiCloud } from "react-icons/fi";
+import { api } from "../../services/api";
 
 export function Details() {
   const { city } = useParams();
@@ -28,7 +28,7 @@ export function Details() {
 
   useEffect(() => {
     async function getWeather() {
-      const response = await app.get(
+      const response = await api.get(
         `/history.json?key=${keyApi}&q=${city}&dt=${date}`
       );
       setWeather(response.data);
@@ -47,7 +47,7 @@ export function Details() {
             <div className="colunaHome">
               <p className="titleDay">dawn</p>
 
-              {weather?.forecast?.forecastday.map((item) => {
+              {/* {weather?.forecast?.forecastday.map((item) => {
                 switch (item?.hour[3]?.condition.text) {
                   case "Clear":
                     return <FiCloud className="icon" />;
@@ -66,14 +66,14 @@ export function Details() {
                   default: 
                     return <FiCloud className="icon" />;
                 }
-              })}
+              })} */}
 
-              {weather?.forecast?.forecastday.map((item) => {
+              {/* {weather?.forecast?.forecastday.map((item) => {
                 return <p className="titleDay">{item?.hour[3]?.temp_c} °C</p>;
-              })}
+              })} */}
             </div>
 
-            <div className="colunaHome">
+            {/* <div className="colunaHome">
               <p className="titleDay">morning</p>
 
               {weather?.forecast?.forecastday.map((item) => {
@@ -100,9 +100,9 @@ export function Details() {
               {weather?.forecast?.forecastday.map((item) => {
                 return <p className="titleDay">{item?.hour[9]?.temp_c} °C</p>;
               })}
-            </div>
+            </div> */}
 
-            <div className="colunaHome">
+            {/* <div className="colunaHome">
               <p className="titleDay">afternoon</p>
 
               {weather?.forecast?.forecastday.map((item) => {
@@ -129,9 +129,9 @@ export function Details() {
               {weather?.forecast?.forecastday.map((item) => {
                 return <p className="titleDay">{item?.hour[15]?.temp_c} °C</p>;
               })}
-            </div>
+            </div> */}
 
-            <div className="colunaHome">
+            {/* <div className="colunaHome">
               <p className="titleDay">night</p>
 
               {weather?.forecast?.forecastday.map((item) => {
@@ -158,7 +158,7 @@ export function Details() {
               {weather?.forecast?.forecastday.map((item) => {
                 return <p className="titleDay">{item?.hour[21]?.temp_c} °C</p>;
               })}
-            </div>
+            </div> */}
           </div>
         </div>
       )}
