@@ -3,6 +3,8 @@ import { useNavigate, useParams } from "react-router-dom";
 import { useWeatherForecast } from "../../hooks/useWeatherForecast";
 import { IoArrowBack } from "react-icons/io5";
 import { WeatherInfoCard } from "../../components/WeatherInfoCard";
+import WeatherHighlights from "../../components/WeatherHighlights";
+import WeatherDetails from "../../components/WeatherDetails";
 
 export default function Weather() {
   const navigate = useNavigate();
@@ -25,7 +27,14 @@ export default function Weather() {
           <IoArrowBack />
         </button>
 
-        <WeatherInfoCard forecast={forecast} />
+        <div className="weatherContent">
+          <WeatherInfoCard forecast={forecast} />
+
+          <div className="smallCards">
+            <WeatherHighlights forecast={forecast} />
+            <WeatherDetails forecast={forecast} />
+          </div>
+        </div>
       </div>
     </div>
   );

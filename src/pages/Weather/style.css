@@ -3,7 +3,7 @@
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  padding-top: 70px;
+  padding-top: 20px;
   background: #020617;
 }
 
@@ -12,6 +12,22 @@
   display: flex;
   align-items: flex-start;
   gap: 16px;
+}
+
+.weatherContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.smallCards {
+  display: flex;
+  gap: 16px;
+}
+
+.smallCards > * {
+  flex: 1;
 }
 
 .backButton {

@@ -1,0 +1,70 @@
+.weatherHighlightsCard {
+  width: 100%;
+  min-height: 220px;
+  border-radius: 14px;
+  padding: 20px;
+  background: linear-gradient(135deg, #172033, #0f172a);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: white;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.periodsSection {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.periodItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.periodLabel {
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0.85;
+  text-transform: capitalize;
+}
+
+.periodIcon {
+  font-size: 24px;
+}
+
+.periodTemp {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.detailsSection {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 16px;
+}
+
+@media (max-width: 1100px) {
+  .periodsSection,
+  .detailsSection {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .weatherHighlightsCard {
+    padding: 16px;
+  }
+
+  .periodsSection,
+  .detailsSection {
+    grid-template-columns: 1fr 1fr;
+  }
+}

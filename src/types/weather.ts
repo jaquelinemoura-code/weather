@@ -3,30 +3,9 @@ export interface WeatherCondition {
   icon: string;
 }
 
-export interface WeatherLocation {
-  name: string;
-  query: string;
-}
-
-export interface WeatherCurrent {
+export interface WeatherHour {
   temp_c: number;
-  feelslike_c: number;
-  humidity: number;
-  wind_kph: number;
   condition: WeatherCondition;
-}
-
-export interface ForecastDay {
-  date: string;
-  day: {
-    maxtemp_c: number;
-    mintemp_c: number;
-    condition: WeatherCondition;
-  };
-  astro: {
-    sunrise: string;
-    sunset: string;
-  };
 }
 
 export interface WeatherForecast {
@@ -53,7 +32,9 @@ export interface WeatherForecast {
       };
       astro: {
         sunrise: string;
+        sunset: string;
       };
+      hour: WeatherHour[];
     }[];
   };
 }

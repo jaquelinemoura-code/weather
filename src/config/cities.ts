@@ -20,10 +20,16 @@ export const cities: CityOption[] = [
   },
   {
     id: 3,
-    name: "Beijing",
-    country: "China",
-    query: "Beijing,China",
+    name: "Dallol",
+    country: "Ethiopia",
+    query: "Dallol,Ethiopia",
   },
+  // {
+  //   id: 3,
+  //   name: "Beijing",
+  //   country: "China",
+  //   query: "Beijing,China",
+  // },
   {
     id: 4,
     name: "Seoul",
